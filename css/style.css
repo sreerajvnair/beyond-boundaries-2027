@@ -217,7 +217,9 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 
 /* accreditations */
 .accred{padding:14px 0;background:#fff;border-bottom:1px solid var(--line)}
-.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 44px}
+.accred-in{display:flex;align-items:center;justify-content:space-between;gap:16px 40px}
+.motto{flex:none;font-size:19px;line-height:26px;font-weight:500;font-style:italic;color:var(--blue);padding-right:40px;border-right:1px solid var(--line)}
+.logos{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:14px 40px}
 .logos img{max-height:46px;max-width:120px;width:auto;object-fit:contain}
 
 /* faq: accordion */
@@ -262,6 +264,9 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
   html{scroll-padding-top:120px}
 }
 @media (max-width:980px){
+  .accred-in{flex-direction:column;gap:10px}
+  .motto{padding-right:0;border-right:0}
+  .logos{justify-content:center}
   .t-big{font-size:96px}
   .hero-theme{font-size:24px;line-height:32px}
   .hero-art{width:70%;opacity:.7}
@@ -307,7 +312,9 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
   .submit-box{text-align:center;justify-content:center}
   .dates th,.dates td{font-size:15px}
   #map{height:380px}
-  .accred .logos{gap:10px 22px}
+  .accred-in{flex-direction:column;gap:10px}
+  .motto{font-size:16px;padding-right:0;border-right:0}
+  .accred .logos{gap:10px 22px;justify-content:center}
   .accred .logos img{max-height:34px;max-width:84px}
 }
 .mail{display:inline-block;margin-top:6px;font-size:14px;line-height:20px;color:var(--link)}
