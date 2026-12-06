@@ -66,8 +66,8 @@ svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-l
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
 .hero-cta .btn{font-size:15px;padding:14px 24px}
 .btn-outline{color:var(--head);border-color:var(--head);background:transparent}.btn-outline:hover{background:var(--head);color:#fff}
-.hero-note{margin-top:28px;font-size:14px;line-height:22px;font-weight:400;color:var(--grey)}
-.hero-note i{color:var(--blue);font-weight:500}
+.hero-note{margin-top:28px;font-size:17px;line-height:27px;font-weight:500;color:var(--head)}
+.hero-note i{color:var(--blue);font-weight:500;font-size:16px}
 
 /* ---------- sections ---------- */
 .sec{padding:60px 0}
