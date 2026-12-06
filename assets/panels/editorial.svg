@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" role="img" aria-label="An open journal with a pen nib">
+  <rect width="480" height="200" fill="#a11834"/>
+  <!-- open journal -->
+  <path d="M100 52 C 150 40, 200 44, 236 62 V 164 C 200 146, 150 142, 100 154 Z" fill="#fff"/>
+  <path d="M372 52 C 322 40, 272 44, 236 62 V 164 C 272 146, 322 142, 372 154 Z" fill="#fff" fill-opacity=".85"/>
+  <g stroke="#a11834" stroke-opacity=".45" stroke-width="3" stroke-linecap="round">
+    <line x1="124" y1="78" x2="214" y2="84"/><line x1="124" y1="96" x2="214" y2="102"/><line x1="124" y1="114" x2="196" y2="119"/><line x1="124" y1="132" x2="208" y2="137"/>
+    <line x1="258" y1="84" x2="348" y2="78"/><line x1="258" y1="102" x2="348" y2="96"/><line x1="258" y1="120" x2="330" y2="114"/>
+  </g>
+  <!-- pen nib -->
+  <g transform="translate(372 132) rotate(35)">
+    <path d="M0 -44 L 16 0 L 0 26 L -16 0 Z" fill="#fff" stroke="#a11834" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="0" y1="-6" x2="0" y2="22" stroke="#a11834" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="-8" r="4" fill="#a11834"/>
+  </g>
+</svg>

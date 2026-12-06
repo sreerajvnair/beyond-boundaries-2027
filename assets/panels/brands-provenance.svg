@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" role="img" aria-label="An origin pin with a leaf beside a brand tag">
+  <rect width="480" height="200" fill="#0f66ab"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2">
+    <ellipse cx="170" cy="160" rx="60" ry="14"/><ellipse cx="170" cy="160" rx="100" ry="24"/><ellipse cx="170" cy="160" rx="140" ry="34"/>
+  </g>
+  <!-- origin pin -->
+  <path d="M170 160 C 140 120, 124 100, 124 76 a46 46 0 0 1 92 0 C 216 100, 200 120, 170 160 Z" fill="#fff"/>
+  <path d="M170 98 C 150 92, 148 70, 168 56 C 190 66, 190 90, 170 98 Z" fill="#0f66ab"/>
+  <path d="M170 98 L 168 64" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- brand tag -->
+  <g transform="translate(300 56) rotate(10)">
+    <path d="M0 0 h96 l22 32 -22 32 h-96 Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="96" cy="32" r="6" fill="#fff"/>
+    <line x1="18" y1="24" x2="70" y2="24" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <line x1="18" y1="40" x2="52" y2="40" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M222 80 C 250 70, 270 74, 296 86" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 6" stroke-linecap="round"/>
+</svg>
