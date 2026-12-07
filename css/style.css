@@ -259,12 +259,12 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 
 /* ---------- featured workshop ---------- */
 .ws{background:var(--maroon);color:#fff;padding:70px 0}
-.ws-in{display:grid;grid-template-columns:5fr 7fr;gap:50px;align-items:center}
+.ws-in{display:grid;grid-template-columns:5fr 7fr;gap:60px;align-items:start}
 .ws-label{display:flex;align-items:center;gap:18px;font-size:14px;line-height:20px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.85)}
 .ws-label:after{content:"";flex:1;max-width:120px;height:1px;background:rgba(255,255,255,.6)}
 .ws h2{font-size:44px;line-height:52px;font-weight:900;text-transform:uppercase;color:#fff;margin:14px 0 20px}
-.ws-text>p:not(.ws-label){font-size:17px;line-height:28px;color:rgba(255,255,255,.92)}
-.ws-meta{display:flex;flex-wrap:wrap;gap:10px 30px;margin:24px 0 30px;font-size:16px;font-weight:500}
+.ws-text>p{font-size:17px;line-height:28px;color:rgba(255,255,255,.92)}
+.ws-meta{display:flex;flex-wrap:wrap;gap:10px 30px;margin:20px 0 0;font-size:16px;font-weight:500}
 .ws-meta li{display:flex;align-items:center;gap:8px}
 .ws-meta svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.6}
 .ws-sub{font-family:"Roboto Serif",Georgia,serif;font-style:italic;font-size:21px!important;line-height:30px!important;color:#fff!important;margin-bottom:16px}
