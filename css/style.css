@@ -51,13 +51,15 @@ svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-l
 .hero-in{position:relative;padding:70px 0 76px}
 .eyebrow{display:flex;align-items:center;gap:28px;max-width:640px;font-size:15px;line-height:20px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--head)}
 .eyebrow:after{content:"";flex:1;height:1px;background:var(--grey)}
-.hero h1{margin:26px 0 0;color:#222;font-weight:500}
-.t-big{display:block;font-size:136px;line-height:.98;letter-spacing:-.035em}
+.hero h1{margin:0;color:#222;font-weight:500}
+.t-big{display:block;font-size:120px;line-height:.98;letter-spacing:-.035em}
 .t-sub{display:block;margin-top:14px;font-size:22px;line-height:28px;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--maroon)}
 .idot{position:relative;display:inline-block}
 .idot svg{position:absolute;left:50%;top:.05em;width:.28em;height:.21em;transform:translateX(-50%)}
 .idot svg circle{mix-blend-mode:multiply}
-.hero-theme{margin-top:22px;font-size:30px;line-height:40px;font-weight:400;color:#666;max-width:820px}
+.hero-theme{margin-top:24px;font-size:36px;line-height:46px;color:var(--maroon);max-width:820px}
+.tagline{font-family:"Roboto Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.005em}
+.hero-theme .tagline{font-weight:500}
 .hero-row{margin-top:34px}
 .hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 0}
 .hero-meta li{display:flex;align-items:center;gap:12px;font-size:21px;line-height:30px;font-weight:400;color:#222}
@@ -286,8 +288,8 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
   .accred-in{flex-direction:column;gap:10px}
   .motto{padding-right:0;border-right:0}
   .logos{justify-content:center}
-  .t-big{font-size:96px}
-  .hero-theme{font-size:24px;line-height:32px}
+  .t-big{font-size:88px}
+  .hero-theme{font-size:28px;line-height:36px}
   .hero-art{width:70%;opacity:.7}
   .why,.band-in{grid-template-columns:repeat(2,1fr)}
   .about,.venue,.travel{grid-template-columns:1fr}
@@ -313,9 +315,9 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
   .hero-in{padding:44px 0 48px}
   .eyebrow{font-size:12px;letter-spacing:.22em;gap:16px}
   .hero h1{margin-top:18px}
-  .t-big{font-size:58px}
+  .t-big{font-size:54px}
   .t-sub{font-size:15px;letter-spacing:.3em;margin-top:10px}
-  .hero-theme{font-size:19px;line-height:27px;margin-top:16px;color:#555}
+  .hero-theme{font-size:23px;line-height:30px;margin-top:16px}
   .hero-row{margin-top:22px}
   .hero-meta{flex-direction:column;align-items:flex-start;gap:8px}
   .ws{padding:50px 0}
