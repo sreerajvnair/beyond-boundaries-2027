@@ -130,6 +130,7 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 .submit-box{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:#fff;box-shadow:var(--card);padding:30px}
 .submit-box h3{font-size:20px;line-height:28px;text-transform:uppercase;margin-bottom:4px}
 .submit-box p{font-size:16px;line-height:26px}
+.submit-box+.submit-box{margin-top:20px}
 
 /* dates: striped table */
 .dates{width:100%;border-collapse:collapse;background:#fff}
