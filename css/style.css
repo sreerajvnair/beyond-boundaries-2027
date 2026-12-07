@@ -210,6 +210,7 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 .person:hover{box-shadow:var(--card-hover)}
 .person img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top}
 .person .info{background:var(--tint);padding:18px 12px;margin-top:10px}
+.person .chair{display:block;color:var(--maroon);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;line-height:20px;margin-bottom:2px}
 .person h3{font-size:16px;line-height:24px;text-transform:uppercase}
 .person p{font-size:15px;line-height:22px;color:var(--grey);margin-top:4px}
 
