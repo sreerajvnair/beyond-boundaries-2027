@@ -399,26 +399,9 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 @media (max-width:980px){.brand .brand-logo{height:40px}}
 @media (max-width:700px){.brand .brand-logo{height:34px}.ws-art{max-width:340px;margin-top:24px}}
 
-/* v23: workshop redesign */
-.ws2{background:var(--tint);padding:84px 0 76px}
-.ws2-top{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center}
-.ws2-art{background:var(--maroon);padding:48px 40px;display:flex;align-items:center;justify-content:center;aspect-ratio:5/4}
-.ws2-art svg{width:100%;height:auto;display:block}
-.ws2 h2{font-size:50px;line-height:56px;font-weight:900;color:var(--maroon);margin:0 0 16px}
-.ws2-sub{font-family:"Roboto Serif",Georgia,serif;font-style:italic;font-size:22px;line-height:32px;color:var(--head);margin:0 0 22px}
-.ws2-intro{font-size:18px;line-height:30px;color:var(--body);margin:0}
-.ws2-hosts{margin-top:30px;display:grid;gap:14px}
-.ws2-hosts-k{font-size:13px;line-height:18px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--grey)}
-.ws2-hosts a{display:flex;align-items:baseline;gap:14px;font-size:17px;line-height:26px;color:var(--head);text-decoration:none;transition:color .2s}
-.ws2-hosts a b{flex:none;width:68px;font-weight:900;color:var(--blue);letter-spacing:.02em}
-.ws2-hosts a i{font-style:normal;color:var(--maroon)}
-.ws2-hosts a:hover{color:var(--maroon)}
-.ws2-hosts a:hover span,.ws2-hosts a:focus-visible{text-decoration:underline}
-.ws2-steps{list-style:none;padding:0;margin:64px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
-.ws2-n{display:block;font-size:64px;line-height:64px;font-weight:900;color:transparent;-webkit-text-stroke:1.5px var(--maroon);margin-bottom:14px}
-.ws2-steps h3{font-size:21px;line-height:28px;font-weight:700;color:var(--head);margin:0 0 8px}
-.ws2-steps p{font-size:16px;line-height:26px;color:var(--body);margin:0}
-.ws2-for{margin:52px 0 0;font-size:19px;line-height:30px;color:var(--head);text-align:center}
-.ws2-for b{color:var(--maroon)}
-@media (max-width:980px){.ws2-top{grid-template-columns:1fr;gap:36px}.ws2-art{order:2;max-width:560px;width:100%}.ws2 h2{font-size:40px;line-height:46px}.ws2-steps{gap:32px}}
-@media (max-width:700px){.ws2{padding:56px 0}.ws2 h2{font-size:32px;line-height:38px}.ws2-sub{font-size:19px;line-height:28px}.ws2-intro{font-size:17px;line-height:28px}.ws2-art{padding:28px 22px}.ws2-hosts a{font-size:16px;gap:10px}.ws2-hosts a b{width:58px}.ws2-steps{grid-template-columns:1fr;gap:28px;margin-top:44px}.ws2-n{font-size:48px;line-height:48px;margin-bottom:8px}.ws2-for{text-align:left;font-size:17px;line-height:28px;margin-top:36px}}
+/* v24: workshop in the standard section layout */
+.ws-stages{margin:12px 0 0;padding-left:22px;list-style:decimal}
+.ws-stages li{padding-left:4px;font-size:inherit;line-height:inherit}
+.ws-stages li+li{margin-top:10px}
+.ws-stages li::marker{color:var(--maroon);font-weight:700}
+.about-text a.inl{color:var(--link);font-weight:500}
