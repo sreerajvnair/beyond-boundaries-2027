@@ -399,27 +399,12 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 @media (max-width:980px){.brand .brand-logo{height:40px}}
 @media (max-width:700px){.brand .brand-logo{height:34px}.ws-art{max-width:340px;margin-top:24px}}
 
-/* v27: workshop modelled on IIM Calcutta */
-.wsx{background:var(--tint);padding:80px 0 72px}
-.wsx-kicker{display:block;font-size:14px;line-height:20px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin-bottom:10px}
-.wsx-title{font-family:"Roboto Serif",Georgia,serif;font-weight:500;font-size:44px;line-height:54px;letter-spacing:-.01em;color:var(--head);text-transform:none;margin:0}
-.wsx-sub{font-size:22px;line-height:32px;color:var(--maroon);margin:8px 0 0}
-.wsx-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin:40px 0 0}
-.wsx-facts dt{font-size:13px;line-height:20px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon)}
-.wsx-facts dd{margin:4px 0 0;font-size:17px;line-height:26px;font-weight:700;color:var(--head)}
-.wsx-facts a{color:var(--head);text-decoration:none}
-.wsx-facts a:hover{color:var(--link);text-decoration:underline}
-.wsx-about{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:start;margin:48px 0 0}
-.wsx-about p{font-size:18px;line-height:30px;color:var(--body);margin:0}
-.wsx-about p a{color:var(--link);font-weight:500}
-.wsx-about img{display:block;width:100%;height:auto}
-.wsx-h3{font-family:"Roboto Serif",Georgia,serif;font-weight:500;font-size:26px;line-height:34px;text-transform:none;color:var(--head);margin:0 0 14px}
-.wsx-about+.wsx-h3{margin-top:48px}
-.wsx-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.wsx-steps span{display:block;font-size:13px;line-height:20px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon)}
-.wsx-steps b{display:block;margin-top:4px;font-size:19px;line-height:28px;color:var(--head)}
-.wsx-steps p{margin:4px 0 0;font-size:16px;line-height:25px;color:var(--body)}
-.wsx-for{margin:36px 0 0;font-size:17px;line-height:27px;color:var(--head)}
-.wsx-for b{color:var(--maroon)}
-@media (max-width:980px){.wsx-about{grid-template-columns:1fr;gap:28px}.wsx-title{font-size:36px;line-height:44px}}
-@media (max-width:700px){.wsx{padding:56px 0 52px}.wsx-title{font-size:30px;line-height:38px}.wsx-sub{font-size:18px;line-height:27px}.wsx-facts,.wsx-steps{grid-template-columns:1fr;gap:20px}.wsx-facts{margin-top:28px}.wsx-about{margin-top:32px}.wsx-about+.wsx-h3{margin-top:36px}.wsx-h3{font-size:22px;line-height:30px}}
+/* v28: compact workshop section */
+.wsx-sub .tagline{font-size:21px;line-height:30px;color:var(--maroon)}
+.wsx-body{display:grid;grid-template-columns:7fr 5fr;gap:44px;align-items:center}
+.wsx-text p{font-size:18px;line-height:30px;color:var(--body);margin:0}
+.wsx-text p+p{margin-top:16px}
+.wsx-text a{color:var(--link);font-weight:500}
+.wsx-body img{display:block;width:100%;height:auto}
+@media (max-width:980px){.wsx-body{grid-template-columns:1fr;gap:26px}}
+@media (max-width:700px){.wsx-sub .tagline{font-size:18px;line-height:27px}.wsx-text p{font-size:17px;line-height:28px}}
