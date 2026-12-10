@@ -399,21 +399,16 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 @media (max-width:980px){.brand .brand-logo{height:40px}}
 @media (max-width:700px){.brand .brand-logo{height:34px}.ws-art{max-width:340px;margin-top:24px}}
 
-/* v28: compact workshop section */
+/* v30: workshop text in two columns */
 .wsx-sub .tagline{font-size:21px;line-height:30px;color:var(--maroon)}
-.wsx-body{display:grid;grid-template-columns:7fr 5fr;gap:44px;align-items:center}
+.wsx-body{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .wsx-text p{font-size:18px;line-height:30px;color:var(--body);margin:0}
 .wsx-text p+p{margin-top:16px}
 .wsx-text a{color:var(--link);font-weight:500}
-.wsx-list{list-style:disc;margin:8px 0 16px;padding-left:24px}
-.wsx-list li{font-size:18px;line-height:30px;color:var(--body);padding-left:4px}
+.wsx-learn h3{font-size:22px;line-height:30px;font-weight:700;text-transform:none;color:var(--head);margin:0 0 10px}
+.wsx-list{list-style:disc;margin:0;padding-left:26px}
+.wsx-list li{font-size:21px;line-height:32px;font-weight:500;color:var(--head);padding-left:6px}
+.wsx-list li+li{margin-top:12px}
 .wsx-list li::marker{color:var(--maroon)}
-.wsx-text p+.wsx-list{margin-top:6px}
-.wsx-logos{background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;padding:44px 32px}
-.wsx-logo{display:flex;align-items:center;gap:16px;text-decoration:none}
-.wsx-cssa img{width:100px;height:auto}
-.wsx-cssa span{display:block;font-size:15px;line-height:21px;font-weight:500;color:#3d4a9c;max-width:180px}
-.wsx-cssa b{display:block;font-size:26px;line-height:32px;font-weight:700;letter-spacing:.04em}
-.wsx-chsdm img{display:block;width:262px;height:71px;object-fit:cover;object-position:left center}
-@media (max-width:980px){.wsx-body{grid-template-columns:1fr;gap:26px}}
-@media (max-width:700px){.wsx-sub .tagline{font-size:18px;line-height:27px}.wsx-text p{font-size:17px;line-height:28px}}
+@media (max-width:980px){.wsx-body{grid-template-columns:1fr;gap:28px}}
+@media (max-width:700px){.wsx-sub .tagline{font-size:18px;line-height:27px}.wsx-text p{font-size:17px;line-height:28px}.wsx-learn h3{font-size:19px;line-height:27px}.wsx-list li{font-size:18px;line-height:28px}}
