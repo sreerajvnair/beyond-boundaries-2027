@@ -194,7 +194,7 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 .panels{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
 .panel{background:#fff;padding:10px;box-shadow:var(--card);transition:box-shadow .3s}
 .panel:hover{box-shadow:var(--card-hover)}
-.panel .thumb{width:100%;aspect-ratio:12/5;object-fit:cover}
+.panel .thumb{width:100%;height:auto;aspect-ratio:12/5;object-fit:cover}
 .panel-body{padding:20px 15px 10px}
 .pno{font-size:13px;line-height:20px;font-weight:700;text-transform:uppercase;color:var(--maroon)}
 .panel h3{font-size:20px;line-height:28px;text-transform:uppercase;margin:4px 0 14px}
@@ -399,9 +399,18 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 @media (max-width:980px){.brand .brand-logo{height:40px}}
 @media (max-width:700px){.brand .brand-logo{height:34px}.ws-art{max-width:340px;margin-top:24px}}
 
-/* v24: workshop in the standard section layout */
-.ws-stages{margin:12px 0 0;padding-left:22px;list-style:decimal}
-.ws-stages li{padding-left:4px;font-size:inherit;line-height:inherit}
-.ws-stages li+li{margin-top:10px}
-.ws-stages li::marker{color:var(--maroon);font-weight:700}
-.about-text a.inl{color:var(--link);font-weight:500}
+/* v25: workshop as a panel-style card */
+.ws-card .thumb{aspect-ratio:4/1}
+.ws-card .panel-body{padding:28px 22px 16px}
+.ws-card h3.ws-title{font-size:40px;line-height:48px;font-weight:500;text-transform:none;color:var(--maroon);margin:0 0 8px}
+.ws-card-sub{font-size:18px;line-height:28px;color:var(--head);margin:0 0 12px}
+.ws-card-intro{font-size:17px;line-height:28px;color:var(--body);margin:0 0 28px}
+.ws-card-cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.ws-card .pno{display:block;margin-bottom:8px}
+.ws-card .speakers a{text-decoration:none}
+.ws-card .speakers a b{color:var(--link)}
+.ws-card .speakers a:hover b{text-decoration:underline}
+.ws-card-for{margin:22px 0 6px;font-size:17px;line-height:26px;color:var(--head)}
+.ws-card-for b{color:var(--maroon)}
+@media (max-width:980px){.ws-card-cols{grid-template-columns:1fr;gap:26px}.ws-card h3.ws-title{font-size:32px;line-height:40px}}
+@media (max-width:700px){.ws-card .thumb{aspect-ratio:3/1}.ws-card .panel-body{padding:22px 12px 10px}.ws-card h3.ws-title{font-size:27px;line-height:34px}.ws-card-sub{font-size:16px;line-height:25px}.ws-card-intro{font-size:16px;line-height:26px}}

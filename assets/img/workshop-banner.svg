@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -4 620 349" role="img" aria-label="An idea leading to a grant proposal, a search for funding and a stack of rupee coins">
-  <rect x="-50" y="-4" width="620" height="349" fill="#a11834"/>
-          <!-- idea -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="An idea becoming a grant proposal, a search for funding and a stack of rupee coins">
+  <rect width="1200" height="300" fill="#a11834"/>
+  <g transform="translate(176 70) scale(1)"><!-- idea -->
           <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round">
             <path d="M58 92a30 30 0 1 1 44 0c-7 8-9 13-9 22h-26c0-9-2-14-9-22Z"/>
             <path d="M68 124h24M70 134h20"/>
             <path d="M80 30v-12M44 46l-9-9M116 46l9-9M28 80H16M132 80h12"/>
           </g>
-          <path d="M104 118C130 112 148 108 166 112" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
-          <!-- proposal -->
+          </g>
+  <path d="M318 150C360 136 404 134 448 146" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g transform="translate(330 16) scale(.82)"><!-- proposal -->
           <path d="M176 44h132l34 34v226H176Z" fill="#fff"/>
           <path d="M308 44v34h34" fill="#f3d9de"/>
           <rect x="198" y="74" width="92" height="12" fill="#a11834"/>
@@ -31,8 +32,9 @@
           <circle cx="352" cy="86" r="38" fill="#a11834" stroke="#fff" stroke-width="7"/>
           <path d="M380 114l30 30" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
           <text x="352" y="101" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="42" font-weight="700" fill="#fff">₹</text>
-          <path d="M346 268C372 262 392 262 410 270" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
-          <!-- funded -->
+          </g>
+  <path d="M712 214C770 200 824 200 872 214" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g transform="translate(430 -76) scale(1.12)"><!-- funded -->
           <g stroke="#a11834" stroke-width="2.5">
             <path d="M420 300v14a40 11 0 0 0 80 0v-14Z" fill="#fff"/>
             <ellipse cx="460" cy="300" rx="40" ry="11" fill="#fff"/>
@@ -43,4 +45,5 @@
           </g>
           <text x="460" y="267" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#a11834">₹</text>
           <g fill="#fff"><circle cx="470" cy="214" r="4"/><circle cx="492" cy="232" r="3"/><circle cx="440" cy="226" r="3"/></g>
-        </svg>
+        </g>
+</svg>
