@@ -400,4 +400,5 @@ h4{font-weight:700;font-size:18px;line-height:30px;color:var(--head)}
 @media (max-width:700px){.brand .brand-logo{height:34px}.ws-art{max-width:340px;margin-top:24px}}
 
 /* v31: links inside the maroon workshop band */
-.ws-text a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.ws-text a{color:#fff;text-decoration:none}
+.ws-text a:hover{opacity:.85}
