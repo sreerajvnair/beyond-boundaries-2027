@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,500&family=Roboto+Serif:ital,opsz,wght@1,8..144,400;1,8..144,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="css/style.css?v=22">
+<link rel="stylesheet" href="css/style.css?v=23">
 </head>
 <body id="top">
 
@@ -19,7 +19,7 @@
 <!-- HEADER: every menu option is always visible -->
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="#top" aria-label="Goa Institute of Management, back to top">
+    <a class="brand" href="https://gim.ac.in" target="_blank" rel="noopener" aria-label="Goa Institute of Management website, opens in a new tab">
       <img class="brand-logo" src="assets/gim-logo-full.png" alt="Goa Institute of Management, Poriem, Sattari, Goa" width="700" height="208">
     </a>
     <nav class="nav" aria-label="Main menu">
@@ -89,12 +89,10 @@
 </section>
 
 <!-- WORKSHOP -->
-<section class="ws" id="workshop" aria-labelledby="ws-title">
-  <div class="wrap ws-in">
-    <div class="ws-head">
-      <h2 id="ws-title">Workshop on Grant Writing</h2>
-      <p class="ws-sub">“Understanding the Grant Writing Landscape and the Art of Grant Writing”</p>
-      <figure class="ws-art" aria-hidden="true">
+<section class="ws2" id="workshop" aria-labelledby="ws-title">
+  <div class="wrap">
+    <div class="ws2-top">
+      <div class="ws2-art" aria-hidden="true">
         <svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg">
           <!-- idea -->
           <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round">
@@ -124,7 +122,7 @@
             <path d="M-7 -14h14L0 6Z" fill="#fff" stroke="#0f66ab" stroke-width="2" stroke-linejoin="round"/>
           </g>
           <!-- search for funding -->
-          <circle cx="352" cy="86" r="38" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-width="7"/>
+          <circle cx="352" cy="86" r="38" fill="#a11834" stroke="#fff" stroke-width="7"/>
           <path d="M380 114l30 30" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
           <text x="352" y="101" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="42" font-weight="700" fill="#fff">₹</text>
           <path d="M346 268C372 262 392 262 410 270" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
@@ -140,17 +138,24 @@
           <text x="460" y="267" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#a11834">₹</text>
           <g fill="#fff"><circle cx="470" cy="214" r="4"/><circle cx="492" cy="232" r="3"/><circle cx="440" cy="226" r="3"/></g>
         </svg>
-      </figure>
+      </div>
+      <div class="ws2-text">
+        <h2 id="ws-title">Workshop on Grant Writing</h2>
+        <p class="ws2-sub">“Understanding the Grant Writing Landscape and the Art of Grant Writing”</p>
+        <p class="ws2-intro">A good research idea still needs someone to fund it, and most of us learn how that works by trial and error. This workshop takes you through the process, from the first search for funding to the finished proposal.</p>
+        <div class="ws2-hosts">
+          <span class="ws2-hosts-k">Hosted by</span>
+          <a href="https://cssa.gim.ac.in" target="_blank" rel="noopener"><b>CSSA</b>Centre for Social Sensitivity and Action <i aria-hidden="true">↗</i></a>
+          <a href="https://chsdm.gim.ac.in" target="_blank" rel="noopener"><b>CHSDM</b>Centre for Health Systems Design &amp; Management <i aria-hidden="true">↗</i></a>
+        </div>
+      </div>
     </div>
-    <div class="ws-text">
-      <p>A good research idea still needs someone to fund it, and most of us learn how that works by trial and error. This workshop, hosted by GIM’s Centre for Social Sensitivity and Action (CSSA) and Centre for Health Systems Design &amp; Management (CHSDM), takes you through the process from the first search to the finished proposal.</p>
-      <ol class="ws-steps">
-        <li><b><span>01</span>Find the funding</b>Spot the research funding opportunities that suit your work.</li>
-        <li><b><span>02</span>Read the funder</b>Understand what funders expect to see in a proposal.</li>
-        <li><b><span>03</span>Write the proposal</b>Develop a grant proposal that meets those expectations.</li>
-      </ol>
-      <p class="ws-for"><b>Designed for</b> PhD scholars from institutions across India and early-career faculty.</p>
-    </div>
+    <ol class="ws2-steps">
+      <li><span class="ws2-n">01</span><h3>Find the funding</h3><p>Spot the research funding opportunities that suit your work.</p></li>
+      <li><span class="ws2-n">02</span><h3>Read the funder</h3><p>Understand what funders expect to see in a proposal.</p></li>
+      <li><span class="ws2-n">03</span><h3>Write the proposal</h3><p>Develop a grant proposal that meets those expectations.</p></li>
+    </ol>
+    <p class="ws2-for"><b>Designed for</b> PhD scholars from institutions across India and early-career faculty.</p>
   </div>
 </section>
 
